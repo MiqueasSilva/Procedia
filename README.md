@@ -1,73 +1,111 @@
+<div align="center">
+
 # Procedia Studio
 
-**Generador profesional offline de instructivos técnicos (SOP), manuales con fotografías de planta y videos operativos Full HD con seguimiento inteligente de puntero.**
+**100% Offline Windows Desktop App for Technical SOP Manuals, Machine Photo Guides & Full HD Auto-Zoom Videos**
 
-> Diseñado para trabajar 100 % en local en Windows (sin nube, sin cuentas externas ni envío de datos).
+*The free, zero-cloud alternative to Scribe, Tango, and Screen Studio — built for engineering, PLC/HMI automation, IT support, QA, and plant documentation.*
 
----
+<p>
+  <a href="https://github.com/MiqueasSilva/Procedia/releases/latest">
+    <img src="https://img.shields.io/github/v/release/MiqueasSilva/Procedia?style=for-the-badge&color=38bdf8&label=Latest%20Release" alt="Latest Release" />
+  </a>
+  <a href="https://github.com/MiqueasSilva/Procedia/releases">
+    <img src="https://img.shields.io/github/downloads/MiqueasSilva/Procedia/total?style=for-the-badge&color=10b981&label=Downloads" alt="Total Downloads" />
+  </a>
+  <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-0ea5e9?style=for-the-badge&logo=windows" alt="Windows 10/11 x64" />
+  <img src="https://img.shields.io/badge/Privacy-100%25%20Offline%20%7C%20No%20Cloud-f59e0b?style=for-the-badge" alt="100% Offline" />
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/Copyright-%C2%A9%202026%20Miqueas%20Silva-64748b?style=for-the-badge" alt="Copyright Miqueas Silva" />
+  </a>
+</p>
 
-## Descarga e Instalación (Windows 10 / 11 — 64 bits)
+<p>
+  <strong>English</strong> &nbsp;|&nbsp; <a href="README.es.md">Español (Guía en Español)</a>
+</p>
 
-1. Ingresá a la página oficial de descargas: **[Descargar Última Versión (Releases)](https://github.com/MiqueasSilva/Procedia/releases/latest)**.
-2. Descargá una de las dos opciones de la última versión:
-   - **`ProcediaStudio_2.0.0_x64-setup.exe`** *(Recomendado)*: Instalador clásico de Windows con acceso directo e instalación automática de WebView2 si tu equipo no lo tiene.
-   - **`ProcediaStudio_2.0.0_Portable.exe`**: Versión ejecutable directa sin instalación.
-3. Ejecutá el archivo descargado.
+<p>
+  <a href="https://github.com/MiqueasSilva/Procedia/releases/latest">
+    <strong>Download Procedia Studio v2.0.0 for Windows &rarr;</strong>
+  </a>
+</p>
 
-> **Nota sobre Windows Defender SmartScreen:** Como es una aplicación independiente sin certificado de firma digital comercial, la primera vez que la abras Windows puede mostrar *"Windows protegió su PC"*. Hacé clic en **«Más información» → «Ejecutar de todas formas»** para continuar.
-
----
-
-## Guía Rápida de Uso
-
-### 1. Primer inicio y acceso local
-- Al abrir **Procedia Studio** por primera vez, definí tu **contraseña local de acceso** (se almacena cifrada únicamente en tu PC con SHA-256 + sal única).
-- Cada usuario mantiene su propia biblioteca independiente en su carpeta de datos de Windows; ningún proyecto o captura personal se comparte ni sale de tu equipo.
-
-### 2. Organización por Proyectos y Filtros
-- En la barra lateral izquierda creá **Carpetas de Proyectos** con código, nombre, cliente/sector y color identificador.
-- Filtrá todos tus instructivos y videos por **texto**, **tipo** (`Instructivos SOP`, `Videos`, `Con Audio`) o **rango de fechas** (`Hoy`, `Últimos 7 días`, `Este mes` o fechas personalizadas) y agrupalos por proyecto o fecha.
-
-### 3. Tres formas de crear documentación
-Desde el panel principal podés elegir el flujo que mejor se adapte a tu trabajo:
-
-| Modo | Ideal para... | Qué hace automáticamente |
-|---|---|---|
-| **Captura por Pasos (SOP)** | Documentar software (PLC, HMI, SCADA, ERP, Web) | Captura pantalla en cada clic o `Enter`, lee el texto del botón con **OCR nativo de Windows**, redacta el título y opcionalmente graba tu voz con micrófono. |
-| **Video + Foco de Puntero** | Mostrar procesos continuos en pantalla | Graba video en alta definición registrando la trayectoria y clics del puntero para generar bloques automáticos de **auto-zoom suave**. |
-| **Manual con Fotos Reales** | Documentar tableros eléctricos, borneras o maquinaria física | Crea un instructivo listo para subir fotos desde tu PC y marcar **puntos de zoom** opcionales sobre componentes exactos. |
-
-### 4. Edición avanzada de pasos, fotos y audio/video
-- **Guion y anotaciones:** Arrastrá pasos para reordenar, fusioná pasos consecutivos, agregá notas técnicas/advertencias y dibujá **flechas, recuadros, insignias numeradas o desenfoque** (para ocultar contraseñas o IPs).
-- **Reemplazar por foto real:** En cualquier paso podés usar **«Usar Foto Real de Máquina»** y elegir un punto de zoom sobre un botón o bornera específica.
-- **Estudio de Video y Audio (Full HD 1080p):**
-  - Mové el cabezal rojo y tocá **«Cortar en cabezal»** para dividir tu audio.
-  - Tocá cualquier segmento de audio o foco de zoom y presioná **`Supr`** (Delete) para eliminarlo al instante.
-  - Usá **`Ctrl + Z`** (o el botón *Deshacer*) para revertir ediciones.
-- **Paseo Interactivo Integrado:** Tocá **«Paseo Interactivo»** en la barra superior para recorrer paso a paso todas las herramientas directamente sobre la interfaz real.
-
-### 5. Atajos globales durante la grabación
-- `Ctrl + Shift + S` — Capturar paso manual al instante.
-- `Ctrl + Shift + P` — Pausar / reanudar grabación y micrófono.
-- `Ctrl + Shift + X` — Finalizar grabación y abrir el editor.
-
-*(Los atajos, el idioma del motor OCR y el alcance multi-monitor —solo ventana activa, monitor del cursor o escritorio completo— se configuran desde el botón de engranaje).*
-
-### 6. Exportación y envío directo
-- **Manual PDF (A4):** Portada institucional personalizable con logotipo, ficha técnica, advertencias y capturas/fotos anotadas.
-- **Video Animado (`.mp4` / `.webm` 1080p):** Exportación directa si no grabaste voz, o edición previa sincronizada en el estudio interno si grabaste narración.
-- **HTML Autocontenido / Markdown + Assets / Copia editable (`.sop.json`).**
-- **Envío rápido:** Botones integrados para preparar y compartir el PDF o Video por **WhatsApp Web** o **Outlook**.
+</div>
 
 ---
 
-## Privacidad y Seguridad
-- Funcionamiento **100 % offline** sin telemetría, servidores externos ni subidas a la nube.
-- Escritura atómica en disco con respaldo `.bak` ante cortes inesperados.
+## Why Procedia Studio?
+
+Most step-capture and screen-recording tools require monthly per-seat subscriptions and upload sensitive screenshots, internal IP addresses, and machine configurations to third-party servers. **Procedia Studio** runs completely locally on your Windows PC.
+
+| Feature | Procedia Studio | Scribe / Tango | Screen Studio (macOS) |
+|---|---|---|---|
+| **100% Offline (No Cloud / No Account)** | ✅ Local storage & local password | ❌ Cloud-only | ⚠️ macOS-only |
+| **Price** | ✅ Free (`All Rights Reserved` desktop build) | 💰 Monthly per user | 💰 Paid license |
+| **Step-by-Step Click Capture + Windows OCR** | ✅ Native offline Windows OCR | ✅ Cloud OCR | ❌ Video only |
+| **Mix Real Machine / Panel Photos + Custom Zoom Point** | ✅ Built-in | ❌ Not designed for plant photos | ❌ |
+| **Continuous Video + Smooth Pointer Auto-Zoom** | ✅ Built-in 1080p studio | ❌ | ✅ |
+| **Built-in Audio Recorder & Timeline Cutter (`Del` key + `Ctrl+Z`)** | ✅ Trim, split & sync voice per step | ❌ | ⚠️ Basic |
+| **Export Formats** | PDF A4, Video (`.mp4`/`.webm`), Self-contained HTML, Markdown, `.sop.json` | Web link / Pro PDF | Video |
+| **Platform** | Windows 10 / 11 (x64) | Browser extension / Desktop | macOS only |
+
+> **App Interface Language:** The current UI is written in **Spanish** with clear icons and an interactive spotlight tour (`Paseo Interactivo`) so anyone can learn the workflow in 2 minutes.
 
 ---
 
-## Copyright y Autoría
+## Download & Installation (Windows 10 / 11 — 64-bit)
 
-**© 2026 MS · Miqueas Silva** — Todos los derechos reservados.  
-Consultá el archivo [LICENSE](LICENSE) para más detalles.
+1. Go to **[Releases (Latest)](https://github.com/MiqueasSilva/Procedia/releases/latest)**.
+2. Choose one of the two official binaries:
+   - **`ProcediaStudio_2.0.0_x64-setup.exe`** *(Recommended)* — Standard Windows installer with Start Menu / Desktop shortcuts and embedded WebView2 bootstrapper.
+   - **`ProcediaStudio_2.0.0_Portable.exe`** — Single-file portable executable (no installation required).
+3. Launch the app and set up your **local password** (stored only on your machine using SHA-256 + unique salt).
+
+> **Windows Defender SmartScreen Note:** Because this independent release does not yet carry a paid commercial EV Code Signing certificate, Windows may display *"Windows protected your PC"* on first launch. Click **"More info" → "Run anyway"**, or verify the binary integrity using the SHA-256 checksums below.
+
+### SHA-256 Checksums (`v2.0.0`)
+
+Verify authenticity in PowerShell with `Get-FileHash <filename> -Algorithm SHA256`:
+
+| File | SHA-256 |
+|---|---|
+| `ProcediaStudio_2.0.0_x64-setup.exe` | `ECD6C243441FC98EAEBFA89B49B79A50AE72E1124FA1A3AE26830BECC454B198` |
+| `ProcediaStudio_2.0.0_Portable.exe` | `D7D411B67BE8C8C51FAD1F34E39BAE201B13AAFAAEF14478F537D839415398F4` |
+
+---
+
+## Core Capabilities
+
+- **1. Step-by-Step SOP Capture (`Captura por Pasos`)**
+  Automatically captures screenshots on every click or `Enter`, extracts button/field labels via **native Windows OCR**, lets you monitor active window / cursor screen / multi-monitor setups, and optionally records your microphone with live level metering.
+- **2. Continuous Video + Pointer Auto-Zoom (`Video + Foco de Puntero`)**
+  Records screen + cursor coordinates and click timestamps so you can add, move, resize, or delete smooth zoom focus blocks in the built-in 1080p editor.
+- **3. Real Plant / Machine Photos (`Manual con Fotos Reales`)**
+  Create manuals from real camera photos of control cabinets, PLCs, HMIs, or machinery, and optionally click **"Marcar Punto de Zoom"** on a specific terminal or button to generate a detail crop.
+- **4. Full Annotation & Privacy Canvas**
+  Draw arrows, highlight boxes, numbered badges, and **blur rectangles** to hide passwords, IP addresses, or confidential client info, plus structured Safety Warning / Technical Note / Prerequisite callouts.
+- **5. Internal Video & Audio Sync Studio**
+  When a step manual includes voice recording, Procedia opens its Full HD timeline studio so you can split audio at the playhead, delete unwanted cuts with the **`Delete` (`Supr`)** key, adjust step durations, or undo with **`Ctrl + Z`**. If no voice was recorded, video exports directly out of the app.
+- **6. Project Organization, Interactive Tour & One-Click Sharing**
+  Group manuals and videos by project folders, filter by date range or type, run the built-in **Interactive Spotlight Tour**, and export to **A4 PDF**, **1080p MP4/WebM**, **Self-contained HTML**, **Markdown + `./assets`**, or share via **WhatsApp Web** / **Outlook**.
+
+---
+
+## Global Recording Hotkeys
+
+| Shortcut | Action |
+|---|---|
+| `Ctrl + Shift + S` | Capture manual step |
+| `Ctrl + Shift + P` | Pause / resume recording & microphone |
+| `Ctrl + Shift + X` | Stop recording and open editor |
+| `Supr` / `Delete` | Remove selected audio or zoom segment in timeline |
+| `Ctrl + Z` | Undo changes in step/audio/video studio |
+
+*(All shortcuts, OCR language, and capture scope can be customized in Preferences).*
+
+---
+
+## Copyright & License
+
+**© 2026 MS · Miqueas Silva** — All rights reserved.  
+See [LICENSE](LICENSE) for full terms.
